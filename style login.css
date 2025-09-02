@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: montserrat;
+    background: linear-gradient(150deg, #5567F2, #5599F2);
+    height: 100vh;
+  
+}
+
+.formulario{
+  position:absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  background: white;
+  border-radius: 10px;
+  
+}
+
+.formulario h1{
+    text-align: center;
+    padding: 0 0 20px 0;
+    border-bottom: 1px solid silver;
+    
+    
+}
+
+.formulario form{
+    padding: 0 40px;
+    box-sizing: border-box;
+
+}
+
+form .username{
+    width: 100%;
+    margin-bottom: 20px;
+    
+    margin: 30px 0;
+}
+
+form .recordar{
+    text-decoration: none;
+
+    font-size: 14px;
+    color: black;
+    transition: color 0.3s ease;
+}
+form .recordar:hover{
+    color: #5599F2;
+}

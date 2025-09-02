@@ -1,0 +1,95 @@
+/* === Reset básico === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* === Fondo general === */
+body {
+  background-image: url("fondo\ de\ pantalla\ pw.png");
+  background-size: cover;       /* Que cubra toda la pantalla */
+  background-repeat: no-repeat; /* Que no se repita */
+  background-position: center center; /* Centrada */
+  
+  height: 100vh;                /* Ocupa toda la altura visible */
+  margin: 0;
+  
+  display: flex;                /* Activa flexbox */
+  justify-content: center;      /* Centrado horizontal */
+  align-items: center;          /* Centrado vertical */
+}
+
+/* === Caja del formulario === */
+.formulario {
+  background: rgba(255, 255, 255, 0.9); /* un poco transparente para ver el fondo */
+  padding: 40px;
+  border-radius: 16px;
+  width: 350px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+/* === Título === */
+.formulario h1 {
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 24px;
+}
+
+/* === Campos de texto === */
+.formulario input[type="text"],
+.formulario input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.formulario input:focus {
+  border-color: #0984e3;
+  outline: none;
+  box-shadow: 0 0 5px rgba(9, 132, 227, 0.5);
+}
+
+/* === Botón === */
+.formulario button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #0984e3;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.formulario button:hover {
+  background: #0652DD;
+}
+
+/* === Links === */
+.formulario .recordar,
+.formulario .registro {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.formulario .recordar a,
+.formulario .registro a {
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s;
+}
+
+.formulario .recordar a:hover,
+.formulario .registro a:hover {
+  color: #0984e3;
+  text-decoration: underline;
+}
